@@ -1,0 +1,11 @@
+echo "Pre-push hook"
+
+# Prettier
+npm run format:check
+
+
+# Eslint check
+npm run lint
+
+# Build
+npm run build
