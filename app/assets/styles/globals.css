@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "./tailwind/tailwindBase.css";
+@import "./tailwind/tailwindComponents.css";
+@import "./tailwind/tailwindTheme.css";
+@import "./tailwind/tailwindContainer.css";
+
+html {
+  scroll-behavior: smooth;
+  color: var(--color-darkGray);
+}
+
+body {
+  transition-duration: 200ms;
+}
+
+.lock {
+  overflow: hidden;
+}

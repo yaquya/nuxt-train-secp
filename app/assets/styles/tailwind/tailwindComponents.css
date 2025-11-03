@@ -1,0 +1,12 @@
+/* this file for custom classes */
+
+@utility h1 {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+@utility center {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}

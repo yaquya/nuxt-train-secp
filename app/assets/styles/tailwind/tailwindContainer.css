@@ -1,0 +1,20 @@
+/* this file for container config */
+
+@utility container {
+  margin: 0 auto;
+  padding-left: var(--container-padding-default);
+  padding-right: var(--container-padding-default);
+
+  @media (width >= 756px) {
+    padding-left: var(--container-padding-tablet);
+    padding-right: var(--container-padding-tablet);
+  }
+  @media (width >= 1024px) {
+    padding-left: var(--container-padding-laptop);
+    padding-right: var(--container-padding-laptop);
+  }
+  @media (width >= 1440px) {
+    padding-left: var(--container-padding-desktop);
+    padding-right: var(--container-padding-desktop);
+  }
+}

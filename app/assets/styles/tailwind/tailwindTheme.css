@@ -1,0 +1,29 @@
+/* this file for custom variables */
+
+@theme {
+  /* colors */
+  /* example */
+  --color-milk: #fdfff5;
+  --color-darkGray: #262222;
+
+  /* fonts */
+  /* example */
+  --font-display: "Roboto", sans-serif;
+
+  /* Экраны / Breakpoints */
+  --breakpoint-*: initial; /* Сброс стандартных breakpoints */
+  --breakpoint-phoneS: 320px;
+  --breakpoint-phoneM: 375px;
+  --breakpoint-phoneL: 568px;
+  --breakpoint-tablet: 756px;
+  --breakpoint-laptopS: 1024px;
+  --breakpoint-laptopM: 1285px;
+  --breakpoint-laptop: 1440px;
+  --breakpoint-desktop: 1855px;
+
+  /* Отступы контейнера */
+  --container-padding-default: 10px;
+  --container-padding-tablet: 20px;
+  --container-padding-laptop: 30px;
+  --container-padding-desktop: 70px;
+}
