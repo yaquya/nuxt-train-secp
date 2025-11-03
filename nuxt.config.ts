@@ -1,43 +1,43 @@
-import tailwindcss from "@tailwindcss/vite";
+import tailwindcss from '@tailwindcss/vite';
 
 export default defineNuxtConfig({
-  compatibilityDate: "2025-07-15",
+  compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
   vite: {
     plugins: [tailwindcss()],
   },
-  css: ["./assets/styles/globals.css"],
+  css: ['./assets/styles/globals.css'],
   components: [
     {
-      path: "~/widgets",
-      extensions: ["*.vue"],
+      path: '~/widgets',
+      extensions: ['*.vue'],
       pathPrefix: false,
-      pattern: "**/*.vue", // добавьте эту строку
+      pattern: '**/*.vue', // добавьте эту строку
     },
     {
-      path: "~/features",
-      extensions: ["*.vue"],
+      path: '~/features',
+      extensions: ['*.vue'],
       pathPrefix: false,
-      pattern: "**/*.vue",
+      pattern: '**/*.vue',
     },
     {
-      path: "~/entities",
-      extensions: ["*.vue"],
+      path: '~/entities',
+      extensions: ['*.vue'],
       pathPrefix: false,
-      pattern: "**/*.vue",
+      pattern: '**/*.vue',
     },
     {
-      path: "~/shared",
-      extensions: ["*.vue"],
+      path: '~/shared',
+      extensions: ['*.vue'],
       pathPrefix: false,
-      pattern: "**/*.vue",
+      pattern: '**/*.vue',
     },
   ],
   modules: [
-    "@nuxt/eslint",
-    "@nuxt/image",
-    "@nuxt/ui",
-    "@nuxt/test-utils",
-    "@nuxt/scripts",
+    '@nuxt/eslint',
+    '@nuxt/image',
+    '@nuxt/ui',
+    '@nuxt/test-utils',
+    '@nuxt/scripts',
   ],
 });

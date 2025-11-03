@@ -1,8 +1,8 @@
-@import "tailwindcss";
-@import "./tailwind/tailwindBase.css";
-@import "./tailwind/tailwindComponents.css";
-@import "./tailwind/tailwindTheme.css";
-@import "./tailwind/tailwindContainer.css";
+@import 'tailwindcss';
+@import './tailwind/tailwindBase.css';
+@import './tailwind/tailwindComponents.css';
+@import './tailwind/tailwindTheme.css';
+@import './tailwind/tailwindContainer.css';
 
 html {
   scroll-behavior: smooth;

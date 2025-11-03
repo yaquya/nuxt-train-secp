@@ -11,8 +11,8 @@
     "test": "jest",
     "test:git": "jest ./tests/Git/checkPull.test.ts",
     "lint": "eslint --config ./eslint.config.mjs",
-    "format:check": "npx prettier app/**/* next.config.ts tsconfig.json --check",
-    "format": "npx prettier app/**/* next.config.ts tsconfig.json --write",
+    "format:check": "npx prettier app/**/* nuxt.config.ts tsconfig.json --check",
+    "format": "npx prettier app/**/* nuxt.config.ts tsconfig.json --write",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },

@@ -1,6 +1,6 @@
 <template>
-  <header class="w-full bg-milk">
-    <article class="container p-8 flex items-center justify-between">
+  <header class="bg-milk w-full">
+    <article class="container flex items-center justify-between p-8">
       <h1 class="h1">SECP</h1>
     </article>
   </header>

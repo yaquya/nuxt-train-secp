@@ -8,7 +8,7 @@
 
   /* fonts */
   /* example */
-  --font-display: "Roboto", sans-serif;
+  --font-display: 'Roboto', sans-serif;
 
   /* Экраны / Breakpoints */
   --breakpoint-*: initial; /* Сброс стандартных breakpoints */
